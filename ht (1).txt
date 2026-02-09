@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiring Skilled Workers & Handymen Made Easy – Nigeria</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #1e293b;
+  color: #e5e7eb;
+  margin: 0;
+  padding: 20px;
+}
+.wrap {
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+h1 { font-size: 20px; margin-bottom: 6px; }
+.intro {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 12px;
+  border: 1px solid #374151;
+  padding: 10px;
+  border-radius: 8px;
+}
+.trust { font-size: 12px; color: #a7f3d0; margin-bottom: 10px; }
+.q { display: none; }
+.q.active { display: block; }
+label { display: block; margin: 8px 0; padding: 8px; border: 1px solid #374151; border-radius: 8px; cursor: pointer; }
+input[type=text], input[type=tel], textarea { width: 100%; padding: 8px; margin-top: 4px; border-radius: 6px; border: 1px solid #374151; background: #0b1224; color: #e5e7eb; }
+textarea { min-height: 60px; }
+.row { display: flex; gap: 10px; margin-top: 12px; }
+button { padding: 8px 12px; border: none; border-radius: 8px; cursor: pointer; }
+.prev { background: #374151; color: #e5e7eb; }
+.next { background: #3b82f6; color: white; }
+.submit { background: #22c55e; color: #022c22; display: none; }
+.success { display: none; margin-top: 12px; text-align: center; color: #22c55e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Hiring Skilled Workers & Handymen Made Easy – Nigeria</h1>
+  <p class="intro">
+    We want to understand how people in Nigeria hire skilled workers (plumbers, electricians, carpenters, cleaners, etc.)
+    and see if a mobile app could make hiring and getting hired easier.
+    <strong>Your responses are confidential and will only be used to improve this service.</strong>
+  </p>
+  <div class="trust">✔ Anonymous analysis • ✔ No spam • ✔ Used only for product improvement</div>
+
+  <form id="form">
+    <!-- Personal Info -->
+    <div class="q active">
+      <h2>Before we begin, please tell us about you</h2>
+      <label>Name (optional)<input type="text" id="name" placeholder="Your name"></label>
+      <label>Phone / WhatsApp (optional)<input type="tel" id="phone" placeholder="e.g. 08012345678"></label>
+    </div>
+
+    <!-- Q1-Q14 -->
+    <div class="q">
+      <h2>1. What best describes you?</h2>
+      <label><input type="radio" name="q1" value="Student"> Student</label>
+      <label><input type="radio" name="q1" value="Employed"> Employed</label>
+      <label><input type="radio" name="q1" value="Self-employed"> Self-employed</label>
+      <label><input type="radio" name="q1" value="Business owner"> Business owner</label>
+      <label><input type="radio" name="q1" value="Artisan / Skilled worker"> Artisan / Skilled worker</label>
+      <label><input type="radio" name="q1" value="Unemployed"> Unemployed</label>
+    </div>
+
+    <div class="q">
+      <h2>2. Have you ever needed to hire a skilled worker?</h2>
+      <label><input type="radio" name="q2" value="Yes"> Yes</label>
+      <label><input type="radio" name="q2" value="No"> No</label>
+    </div>
+
+    <div class="q">
+      <h2>3. How do you usually find skilled workers?</h2>
+      <label><input type="radio" name="q3" value="Asking friends or family"> Asking friends or family</label>
+      <label><input type="radio" name="q3" value="Phone contacts"> Phone contacts</label>
+      <label><input type="radio" name="q3" value="Roadside workers"> Roadside workers</label>
+      <label><input type="radio" name="q3" value="Social media"> Social media (WhatsApp, Facebook, etc.)</label>
+      <label><input type="radio" name="q3" value="Online platforms"> Online platforms (Jiji, PiggyVest, etc.)</label>
+      <label><input type="radio" name="q3" value="I don’t know"> I don’t know where to find them</label>
+    </div>
+
+    <div class="q">
+      <h2>4. What problems do you face when hiring workers? (Select all that apply)</h2>
+      <label><input type="checkbox" name="q4" value="Stress of asking for contacts"> Stress of asking for contacts</label>
+      <label><input type="checkbox" name="q4" value="Unreliable workers"> Unreliable workers</label>
+      <label><input type="checkbox" name="q4" value="Poor quality of work"> Poor quality of work</label>
+      <label><input type="checkbox" name="q4" value="Workers not showing up"> Workers not showing up</label>
+      <label><input type="checkbox" name="q4" value="No way to verify skills"> No way to verify skills</label>
+      <label><input type="checkbox" name="q4" value="Overcharging"> Overcharging</label>
+      <label>Other: <input type="text" id="q4_other" placeholder="Please specify"></label>
+    </div>
+
+    <div class="q">
+      <h2>5. How stressful is it to find a reliable worker?</h2>
+      <label><input type="radio" name="q5" value="Very stressful"> Very stressful</label>
+      <label><input type="radio" name="q5" value="Somewhat stressful"> Somewhat stressful</label>
+      <label><input type="radio" name="q5" value="Neutral"> Neutral</label>
+      <label><input type="radio" name="q5" value="Not stressful"> Not stressful</label>
+    </div>
+
+    <div class="q">
+      <h2>6. Would you use an app that helps you hire verified skilled workers easily?</h2>
+      <label><input type="radio" name="q6" value="Definitely yes"> Definitely yes</label>
+      <label><input type="radio" name="q6" value="Maybe"> Maybe</label>
+      <label><input type="radio" name="q6" value="Not sure"> Not sure</label>
+      <label><input type="radio" name="q6" value="No"> No</label>
+    </div>
+
+    <div class="q">
+      <h2>7. Which services would you want on the app? (Select all that apply)</h2>
+      <label><input type="checkbox" name="q7" value="Electricians"> Electricians</label>
+      <label><input type="checkbox" name="q7" value="Plumbers"> Plumbers</label>
+      <label><input type="checkbox" name="q7" value="Carpenters"> Carpenters</label>
+      <label><input type="checkbox" name="q7" value="Cleaners"> Cleaners</label>
+      <label><input type="checkbox" name="q7" value="Mechanics"> Mechanics</label>
+      <label><input type="checkbox" name="q7" value="Painters"> Painters</label>
+      <label><input type="checkbox" name="q7" value="IT/Tech repairs"> IT/Tech repairs</label>
+      <label>Other: <input type="text" id="q7_other" placeholder="Please specify"></label>
+    </div>
+
+    <div class="q">
+      <h2>8. How important is it to see ratings and reviews before hiring a worker?</h2>
+      <label><input type="radio" name="q8" value="Very important"> Very important</label>
+      <label><input type="radio" name="q8" value="Important"> Important</label>
+      <label><input type="radio" name="q8" value="Slightly important"> Slightly important</label>
+      <label><input type="radio" name="q8" value="Not important"> Not important</label>
+    </div>
+
+    <div class="q">
+      <h2>9. Do you know skilled workers who struggle to find jobs?</h2>
+      <label><input type="radio" name="q9" value="Yes"> Yes</label>
+      <label><input type="radio" name="q9" value="No"> No</label>
+    </div>
+
+    <div class="q">
+      <h2>10. If you are a skilled worker, would you like to get jobs through an app?</h2>
+      <label><input type="radio" name="q10" value="Yes"> Yes</label>
+      <label><input type="radio" name="q10" value="Maybe"> Maybe</label>
+      <label><input type="radio" name="q10" value="No"> No</label>
+      <label><input type="radio" name="q10" value="Not applicable"> Not applicable</label>
+    </div>
+
+    <div class="q">
+      <h2>11. Would you be willing to pay a small service fee to hire a worker through the app?</h2>
+      <label><input type="radio" name="q11" value="Yes"> Yes</label>
+      <label><input type="radio" name="q11" value="Maybe"> Maybe</label>
+      <label><input type="radio" name="q11" value="No"> No</label>
+    </div>
+
+    <div class="q">
+      <h2>12. What feature is most important to you? (Select as many as you like)</h2>
+      <label><input type="checkbox" name="q12" value="Verified workers"> Verified workers</label>
+      <label><input type="checkbox" name="q12" value="Affordable pricing"> Affordable pricing</label>
+      <label><input type="checkbox" name="q12" value="Fast response"> Fast response</label>
+      <label><input type="checkbox" name="q12" value="Ratings & reviews"> Ratings & reviews</label>
+      <label><input type="checkbox" name="q12" value="Location-based search"> Location-based search</label>
+    </div>
+
+    <div class="q">
+      <h2>13. What is your biggest concern about hiring workers through an app?</h2>
+      <textarea name="q13" placeholder="Your answer"></textarea>
+    </div>
+
+    <div class="q">
+      <h2>14. What feature would make this app perfect for you?</h2>
+      <textarea name="q14" placeholder="Your answer"></textarea>
+    </div>
+
+    <div class="row">
+      <button type="button" class="prev" id="prev">Previous</button>
+      <button type="button" class="next" id="next">Next</button>
+      <button type="submit" class="submit" id="submit">Submit</button>
+    </div>
+  </form>
+
+  <div class="success" id="success">
+    <h2>Thank you for your time! 🎉</h2>
+    <p>Your feedback will help build a platform that makes hiring skilled workers stress-free and creates job opportunities for talented Nigerians.</p>
+    <p>You can also contact us via <a href="https://wa.me/2348012345678" target="_blank">WhatsApp</a> if you want updates.</p>
+  </div>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.6.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.6.1/firebase-firestore.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyCUTGQlvBuS47am9gQKCHl77Fm2Ug4PQkE",
+  authDomain: "handymen-survey.firebaseapp.com",
+  projectId: "handymen-survey",
+  storageBucket: "handymen-survey.appspot.com",
+  messagingSenderId: "548405687933",
+  appId: "1:548405687933:web:b2bf9f035ef5b45a502314"
+};
+
+const app = firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+// Slide logic
+const qs = Array.from(document.querySelectorAll('.q'));
+let i = 0;
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const submit = document.getElementById('submit');
+const form = document.getElementById('form');
+const success = document.getElementById('success');
+
+function show(idx){
+  qs.forEach(q=>q.classList.remove('active'));
+  qs[idx].classList.add('active');
+  prev.style.display = idx===0?'none':'inline-block';
+  next.style.display = idx===qs.length-1?'none':'inline-block';
+  submit.style.display = idx===qs.length-1?'inline-block':'none';
+}
+show(i);
+
+next.onclick = ()=>{ i = Math.min(i+1, qs.length-1); show(i); };
+prev.onclick = ()=>{ i = Math.max(i-1, 0); show(i); };
+
+// Submit
+form.addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const data = {
+    name: document.getElementById('name').value.trim(),
+    phone: document.getElementById('phone').value.trim(),
+    q1: form.q1.value || "",
+    q2: form.q2.value || "",
+    q3: form.q3.value || "",
+    q4: Array.from(form.q4).filter(c=>c.checked).map(c=>c.value),
+    q4_other: document.getElementById('q4_other').value.trim(),
+    q5: form.q5.value || "",
+    q6: form.q6.value || "",
+    q7: Array.from(form.q7).filter(c=>c.checked).map(c=>c.value),
+    q7_other: document.getElementById('q7_other').value.trim(),
+    q8: form.q8.value || "",
+    q9: form.q9.value || "",
+    q10: form.q10.value || "",
+    q11: form.q11.value || "",
+    q12: Array.from(form.q12).filter(c=>c.checked).map(c=>c.value),
+    q13: form.q13.value.trim(),
+    q14: form.q14.value.trim(),
+    timestamp: new Date()
+  };
+  try {
+    await db.collection("responses").add(data);
+    form.style.display='none';
+    success.style.display='block';
+  } catch(err){
+    alert("Error saving response. Please try again.");
+    console.error(err);
+  }
+});
+</script>
+</body>
+</html>
